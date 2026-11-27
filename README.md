@@ -1,18 +1,18 @@
 ### Hi, I'm Andres 👋
 
-Forward Deployed Engineer in Colombia 🇨🇴. I embed with client teams and take their problems from requirements to production.
+Full-stack Forward Deployed Engineer from Colombia 🇨🇴. I embed with client teams and take their problems from requirements to production.
 
 Contact: [Email](mailto:andresaguilarm0407@gmail.com)
 
 ### What I do
 
-- **2+ years of work experience** embedded with 3 clients, including a multinational entertainment company and an industrial manufacturer
-- **AI agents**: I use AI orchestrators to drive development across multiple projects at once
+- **2+ years of work experience** embedded with multiple clients, including a multinational entertainment company and an industrial manufacturer
+- **Agentic development**: I orchestrate AI agents across multiple projects at once, following best practices: plan before coding, verification loops (tests, type checks, independent reviews) and well-managed context
 - **Side projects** with real users, built from scratch, deployed and maintained by me
 
 ### Public projects
 
-- **[Tablok](https://github.com/andres-aguilar-dev/tablok)** — Lightweight database viewer for macOS and Windows
+- **[Tablok](https://github.com/andres-aguilar-dev/tablok)** — Lightweight and performant database viewer for macOS and Windows
 
 ### Open source contributions
 
@@ -25,10 +25,10 @@ Contact: [Email](mailto:andresaguilarm0407@gmail.com)
 <details>
 <summary>🇪🇸 Español</summary>
 
-Forward Deployed Engineer en Colombia 🇨🇴. Me integro en los equipos del cliente y llevo sus problemas desde los requisitos hasta producción.
+Full-stack Forward Deployed Engineer en Colombia 🇨🇴. Me integro en los equipos del cliente y llevo sus problemas desde los requisitos hasta producción.
 
 - **Más de 2 años de experiencia laboral** integrado con 3 clientes, entre ellos una multinacional de entretenimiento y una empresa manufacturera industrial
-- **Agentes de IA**: uso orquestadores de IA para llevar el desarrollo de varios proyectos a la vez
+- **Desarrollo agéntico**: orquesto agentes de IA en varios proyectos a la vez, siguiendo buenas prácticas: planificar antes de programar, loops de verificación (tests, chequeo de tipos, revisiones independientes) y buen manejo del contexto
 - **Proyectos personales** con usuarios reales, hechos desde cero, desplegados y mantenidos por mí
 
 </details>
