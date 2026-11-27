@@ -2,7 +2,7 @@
 
 Forward Deployed Engineer in Colombia 🇨🇴. I embed with client teams and take their problems from requirements to production.
 
-[Email](mailto:andresaguilarm0407@gmail.com)
+Contact: [Email](mailto:andresaguilarm0407@gmail.com)
 
 ### What I do
 
@@ -10,7 +10,7 @@ Forward Deployed Engineer in Colombia 🇨🇴. I embed with client teams and ta
 - **AI agents**: I use AI orchestrators to drive development across multiple projects at once
 - **Side projects** with real users, built from scratch, deployed and maintained by me
 
-### Public projects I build and maintain
+### Public projects
 
 - **[Tablok](https://github.com/andres-aguilar-dev/tablok)** — Lightweight database viewer for macOS and Windows
 
