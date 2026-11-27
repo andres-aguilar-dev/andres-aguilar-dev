@@ -6,13 +6,13 @@ Contact: [Email](mailto:andresaguilarm0407@gmail.com)
 
 ### What I do
 
-- **2+ years of work experience** embedded with multiple clients, including a multinational entertainment company and an industrial manufacturer
+- **2+ years of work experience** embedded with multiple enterprise clients, including a multinational entertainment company and an industrial manufacturer
 - **Agentic development**: I orchestrate AI agents across multiple projects at once, following best practices: plan before coding, verification loops (tests, type checks, independent reviews) and well-managed context
 - **Side projects** with real users, built from scratch, deployed and maintained by me
 
 ### Public projects
 
-- **[Tablok](https://github.com/andres-aguilar-dev/tablok)** — Lightweight and performant database viewer for macOS and Windows
+- **[Tablok](https://github.com/andres-aguilar-dev/tablok)** — Fast, lightweight PostgreSQL, SQL Server and SQLite client for macOS and Windows (Rust + Tauri, ~11 MB). Filters without SQL, foreign key navigation, production safety and an SQL editor, in English and Spanish
 
 ### Open source contributions
 
@@ -27,8 +27,12 @@ Contact: [Email](mailto:andresaguilarm0407@gmail.com)
 
 Full-stack Forward Deployed Engineer en Colombia 🇨🇴. Me integro en los equipos del cliente y llevo sus problemas desde los requisitos hasta producción.
 
-- **Más de 2 años de experiencia laboral** integrado con 3 clientes, entre ellos una multinacional de entretenimiento y una empresa manufacturera industrial
+- **Más de 2 años de experiencia laboral** integrado con múltiples clientes empresariales, entre ellos una multinacional de entretenimiento y una empresa manufacturera industrial
 - **Desarrollo agéntico**: orquesto agentes de IA en varios proyectos a la vez, siguiendo buenas prácticas: planificar antes de programar, loops de verificación (tests, chequeo de tipos, revisiones independientes) y buen manejo del contexto
 - **Proyectos personales** con usuarios reales, hechos desde cero, desplegados y mantenidos por mí
+
+**Proyectos públicos**
+
+- **[Tablok](https://github.com/andres-aguilar-dev/tablok)**: cliente rápido y liviano de PostgreSQL, SQL Server y SQLite para macOS y Windows (Rust + Tauri, ~11 MB). Filtros sin SQL, navegación por claves foráneas, protección en producción y editor SQL, en inglés y español
 
 </details>
