@@ -2,7 +2,7 @@
 
 Full-stack Forward Deployed Engineer from Colombia 🇨🇴. I embed with client teams and take their problems from requirements to production.
 
-Contact: [Email](mailto:andresaguilarm0407@gmail.com)
+Contact: [andresaguilarm0407@gmail.com](mailto:andresaguilarm0407@gmail.com)
 
 ### What I do
 
