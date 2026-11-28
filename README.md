@@ -18,6 +18,7 @@ Contact: [andresaguilarm0407@gmail.com](mailto:andresaguilarm0407@gmail.com)
 ### Open source contributions
 
 - Merged PR in [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883)
+- Merged PR in [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947)
 
 ### Stack
 
@@ -36,5 +37,10 @@ Full-stack Forward Deployed Engineer en Colombia 🇨🇴. Me integro en los equ
 
 - **[Tablok](https://github.com/andres-aguilar-dev/tablok)**: cliente rápido y liviano de PostgreSQL, SQL Server y SQLite para macOS y Windows (Rust + Tauri, ~11 MB). Filtros sin SQL, navegación por claves foráneas, protección en producción y editor SQL, en inglés y español
 - **[Agent Pill](https://github.com/andres-aguilar-dev/agent-pill)**: widget flotante para macOS que muestra de un vistazo mis sesiones de Claude Code y T3 Code: trabajando, esperando respuesta, terminadas o con error (Rust + Tauri + React). Siempre encima, en todos los escritorios, animado, local y de solo lectura
+
+**Contribuciones open source**
+
+- PR mergeado en [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883)
+- PR mergeado en [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947)
 
 </details>
