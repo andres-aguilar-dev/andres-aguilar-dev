@@ -13,6 +13,7 @@ Contact: [andresaguilarm0407@gmail.com](mailto:andresaguilarm0407@gmail.com)
 ### Public projects
 
 - **[Tablok](https://github.com/andres-aguilar-dev/tablok)** — Fast, lightweight PostgreSQL, SQL Server and SQLite client for macOS and Windows (Rust + Tauri, ~11 MB). Filters without SQL, foreign key navigation, production safety and an SQL editor, in English and Spanish
+- **[Agent Pill](https://github.com/andres-aguilar-dev/agent-pill)** — Floating macOS widget that shows my Claude Code and T3 Code sessions at a glance: working, waiting for an answer, done or failed (Rust + Tauri + React). Always on top, on every Space, animated, local and read-only
 
 ### Open source contributions
 
@@ -34,5 +35,6 @@ Full-stack Forward Deployed Engineer en Colombia 🇨🇴. Me integro en los equ
 **Proyectos públicos**
 
 - **[Tablok](https://github.com/andres-aguilar-dev/tablok)**: cliente rápido y liviano de PostgreSQL, SQL Server y SQLite para macOS y Windows (Rust + Tauri, ~11 MB). Filtros sin SQL, navegación por claves foráneas, protección en producción y editor SQL, en inglés y español
+- **[Agent Pill](https://github.com/andres-aguilar-dev/agent-pill)**: widget flotante para macOS que muestra de un vistazo mis sesiones de Claude Code y T3 Code: trabajando, esperando respuesta, terminadas o con error (Rust + Tauri + React). Siempre encima, en todos los escritorios, animado, local y de solo lectura
 
 </details>
