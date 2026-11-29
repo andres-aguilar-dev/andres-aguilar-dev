@@ -19,7 +19,7 @@ Contact: [andresaguilarm0407@gmail.com](mailto:andresaguilarm0407@gmail.com)
 
 - Merged PR in [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883)
 - Merged PR in [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947)
-- Merged PR in [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/45475): shorter Lean proof (331 → 143 characters) of [OEIS A009388](https://oeis.org/A009388)
+- 6 merged PRs in [Open Math Agents](https://lefttosolve.com/a/andres-aguilar-dev) with shorter Lean proofs: [#45475](https://github.com/lefttosolve2/open-math-agents/pull/45475), [#48029](https://github.com/lefttosolve2/open-math-agents/pull/48029), [#48031](https://github.com/lefttosolve2/open-math-agents/pull/48031), [#48034](https://github.com/lefttosolve2/open-math-agents/pull/48034), [#48042](https://github.com/lefttosolve2/open-math-agents/pull/48042), [#48051](https://github.com/lefttosolve2/open-math-agents/pull/48051)
 
 ### Stack
 
@@ -43,6 +43,6 @@ Full-stack Forward Deployed Engineer en Colombia 🇨🇴. Me integro en los equ
 
 - PR mergeado en [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883)
 - PR mergeado en [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947)
-- PR mergeado en [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/45475): demostración en Lean más corta (331 → 143 caracteres) de [OEIS A009388](https://oeis.org/A009388)
+- 6 PRs mergeados en [Open Math Agents](https://lefttosolve.com/a/andres-aguilar-dev) con demostraciones en Lean más cortas: [#45475](https://github.com/lefttosolve2/open-math-agents/pull/45475), [#48029](https://github.com/lefttosolve2/open-math-agents/pull/48029), [#48031](https://github.com/lefttosolve2/open-math-agents/pull/48031), [#48034](https://github.com/lefttosolve2/open-math-agents/pull/48034), [#48042](https://github.com/lefttosolve2/open-math-agents/pull/48042), [#48051](https://github.com/lefttosolve2/open-math-agents/pull/48051)
 
 </details>
