@@ -19,6 +19,7 @@ Contact: [andresaguilarm0407@gmail.com](mailto:andresaguilarm0407@gmail.com)
 
 - Merged PR in [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883)
 - Merged PR in [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947)
+- Merged PR in [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/45475): shorter Lean proof (331 → 143 characters) of [OEIS A009388](https://oeis.org/A009388)
 
 ### Stack
 
@@ -42,5 +43,6 @@ Full-stack Forward Deployed Engineer en Colombia 🇨🇴. Me integro en los equ
 
 - PR mergeado en [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883)
 - PR mergeado en [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947)
+- PR mergeado en [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/45475): demostración en Lean más corta (331 → 143 caracteres) de [OEIS A009388](https://oeis.org/A009388)
 
 </details>
