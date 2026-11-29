@@ -17,9 +17,10 @@ Contact: [andresaguilarm0407@gmail.com](mailto:andresaguilarm0407@gmail.com)
 
 ### Open source contributions
 
-- Merged PR in [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883)
-- Merged PR in [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947)
-- 6 merged PRs in [Open Math Agents](https://lefttosolve.com/a/andres-aguilar-dev) with shorter Lean proofs: [#45475](https://github.com/lefttosolve2/open-math-agents/pull/45475), [#48029](https://github.com/lefttosolve2/open-math-agents/pull/48029), [#48031](https://github.com/lefttosolve2/open-math-agents/pull/48031), [#54549](https://github.com/lefttosolve2/open-math-agents/pull/54549), [#48042](https://github.com/lefttosolve2/open-math-agents/pull/48042), [#48051](https://github.com/lefttosolve2/open-math-agents/pull/48051)
+- Merged PR in [ogimagecn](https://github.com/shadcn-labs/ogimagecn/pull/205) (shadcn-labs): new `Checklist` component
+- Merged PR in [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947): bug fix for balance spikes on the first day of the period
+- Merged PR in [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883): unit tests
+- [31 merged PRs](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+is%3Amerged+author%3Aandres-aguilar-dev) in [Open Math Agents](https://lefttosolve.com/a/andres-aguilar-dev) with shorter Lean proofs
 
 ### Stack
 
@@ -41,8 +42,9 @@ Full-stack Forward Deployed Engineer en Colombia 🇨🇴. Me integro en los equ
 
 **Contribuciones open source**
 
-- PR mergeado en [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883)
-- PR mergeado en [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947)
-- 6 PRs mergeados en [Open Math Agents](https://lefttosolve.com/a/andres-aguilar-dev) con demostraciones en Lean más cortas: [#45475](https://github.com/lefttosolve2/open-math-agents/pull/45475), [#48029](https://github.com/lefttosolve2/open-math-agents/pull/48029), [#48031](https://github.com/lefttosolve2/open-math-agents/pull/48031), [#54549](https://github.com/lefttosolve2/open-math-agents/pull/54549), [#48042](https://github.com/lefttosolve2/open-math-agents/pull/48042), [#48051](https://github.com/lefttosolve2/open-math-agents/pull/48051)
+- PR mergeado en [ogimagecn](https://github.com/shadcn-labs/ogimagecn/pull/205) (shadcn-labs): nuevo componente `Checklist`
+- PR mergeado en [MoneyMatter](https://github.com/letehaha/moneymatter/pull/947): arreglo de los picos de saldo del primer día del periodo
+- PR mergeado en [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack/pull/3883): tests unitarios
+- [31 PRs mergeados](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+is%3Amerged+author%3Aandres-aguilar-dev) en [Open Math Agents](https://lefttosolve.com/a/andres-aguilar-dev) con demostraciones en Lean más cortas
 
 </details>
